@@ -35,3 +35,8 @@ claude mcp add --transport http jvlang https://jvlangai.com/mcp
 ## Data Snapshot
 - Half-veiled benchmark JSON: `data/ccusage-benchmark-2026-12-11.json`
 - Live authoritative source: https://jvlangai.com/alive
+
+## 2026-12-12 Live Benchmark Sync (776 Relays · 356 Online 45.9%)
+- **Enterprise 6% VAT Invoice Compliance**: [阿里云百炼 / 腾讯云 6% 专票对公选型指南](https://jvlangai.com/guides/enterprise-claude-api-invoice-compliance-2026?utm_source=github_repo&utm_campaign=tutorial-share)
+- **15 New December Flagships**: [GPT-6.3 Astra (/) · MiniMax M4 (.8/.1) · GLM 5.4 (.4/.4) · Gemini 4 实时比价](https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison?utm_source=github_repo&utm_campaign=g1030-20)
+- **Fixed-Rate Pro Accounts vs API**: [40+ 款 AI 成品号与独享订阅清单 (/gpt-recharge)](https://jvlangai.com/gpt-recharge?utm_source=github_repo&utm_campaign=tutorial-share)
